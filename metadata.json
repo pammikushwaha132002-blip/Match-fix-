@@ -1,0 +1,6 @@
+{
+  "name": "MatchEdge AI",
+  "description": "Football trading match finder and backtesting terminal for Over 2.5 Pre-match and Under 2.5 Live 10-minute strategies in IST and INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

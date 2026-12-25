@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #0A0E14;
+  --color-surface: #111720;
+  --color-surface-elevated: #17202C;
+  --color-surface-hover: #1D2735;
+  --color-line: #222D3C;
+  --color-line-strong: #2E3C4F;
+
+  --color-ink: #E6EDF5;
+  --color-ink-secondary: #A2B1C4;
+  --color-ink-muted: #708299;
+
+  --color-signal-select: #16A34A;
+  --color-signal-select-text: #4ADE80;
+  --color-signal-wait: #D97706;
+  --color-signal-wait-text: #FBBF24;
+  --color-signal-avoid: #DC2626;
+  --color-signal-avoid-text: #F87171;
+  --color-accent: #22C55E;
+}
+
+@layer base {
+  html {
+    background-color: #0A0E14;
+    color: #E6EDF5;
+    font-family: "DM Sans", system-ui, sans-serif;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom subtle dark scrollbar for dense trading tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0E14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222D3C;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2E3C4F;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
